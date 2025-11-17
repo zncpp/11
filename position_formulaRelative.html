@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS3 position: relative 예제</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            display: inline-block; 
+            margin: 10px;         
+        }
+
+        
+        .box:nth-child(1) {
+            background-color: red;
+            position: relative;
+            top: 20px;
+            left: 0px;
+        }
+
+    
+        .box:nth-child(2) {
+            background-color: green;
+            position: relative;
+            top: 0px;
+            left: 30px;
+        }
+
+
+        .box:nth-child(3) {
+            background-color: blue;
+            position: relative;
+            top: -15px;
+            left: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+</body>
+</html>
